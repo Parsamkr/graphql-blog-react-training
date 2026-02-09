@@ -1,0 +1,158 @@
+/* Taberna Extras & Script */
+@font-face {
+  font-family: "Taberna Extras";
+  src: url("../fonts/Taberna/Taberna-Extras.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Script";
+  src: url("../fonts/Taberna/Taberna-Script.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Taberna Sans - Regular */
+@font-face {
+  font-family: "Taberna Sans";
+  src: url("../fonts/Taberna/TabernaSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Sans Inline";
+  src: url("../fonts/Taberna/TabernaSans-RegularIn.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Sans Inline Light";
+  src: url("../fonts/Taberna/TabernaSans-RegularInL.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Sans Shadow";
+  src: url("../fonts/Taberna/TabernaSans-RegularSh.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Sans Shadow Light";
+  src: url("../fonts/Taberna/TabernaSans-RegularShL.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Taberna Sans - Black */
+@font-face {
+  font-family: "Taberna Sans";
+  src: url("../fonts/Taberna/TabernaSans-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Sans Inline";
+  src: url("../fonts/Taberna/TabernaSans-BlackIn.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Sans Inline Light";
+  src: url("../fonts/Taberna/TabernaSans-BlackInL.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Sans Shadow";
+  src: url("../fonts/Taberna/TabernaSans-BlackSh.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Sans Shadow Light";
+  src: url("../fonts/Taberna/TabernaSans-BlackShL.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* Taberna Serif - Regular */
+@font-face {
+  font-family: "Taberna Serif";
+  src: url("../fonts/Taberna/TabernaSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Serif Inline";
+  src: url("../fonts/Taberna/TabernaSerif-RegularIn.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Serif Inline Light";
+  src: url("../fonts/Taberna/TabernaSerif-RegularInL.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Serif Shadow";
+  src: url("../fonts/Taberna/TabernaSerif-RegularSh.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Serif Shadow Light";
+  src: url("../fonts/Taberna/TabernaSerif-RegularShL.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Taberna Serif - Black */
+@font-face {
+  font-family: "Taberna Serif";
+  src: url("../fonts/Taberna/TabernaSerif-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Serif Inline";
+  src: url("../fonts/Taberna/TabernaSerif-BlackIn.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Serif Inline Light";
+  src: url("../fonts/Taberna/TabernaSerif-BlackInL.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Serif Shadow";
+  src: url("../fonts/Taberna/TabernaSerif-BlackSh.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Taberna Serif Shadow Light";
+  src: url("../fonts/Taberna/TabernaSerif-BlackShL.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
